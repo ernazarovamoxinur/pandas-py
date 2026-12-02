@@ -1,0 +1,11 @@
+courier_id,full_name,phone,vehicle,hire_date,city
+1,Akmal Sodiqov,+998 90 111 22 33,bike,2022-03-01,Tashkent
+2,Bobur Yo'ldoshev,+998 91 222 33 44,scooter,2021-11-15,Tashkent
+3,Dilshod Karimov,+998 93 333 44 55,car,2023-06-20,Samarkand
+4,Eldor Tursunov,+998 94 444 55 66,bike,2024-01-10,Tashkent
+5,Farrux Ergashev,+998 95 555 66 77,scooter,2022-08-05,Bukhara
+6,G'ulom Aliyev,+998 90 666 77 88,car,2020-09-30,Tashkent
+7,Husan Rasulov,+998 91 777 88 99,bike,2023-04-12,Namangan
+8,Ibrohim Saidov,+998 93 888 99 00,scooter,2024-07-22,Tashkent
+9,Jasur Nazarov,+998 94 100 22 33,car,2021-05-18,Andijan
+10,Komil Yusupov,+998 95 200 33 44,bike,2023-12-01,Fergana
